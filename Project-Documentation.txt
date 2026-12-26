@@ -1,0 +1,80 @@
+BELLEVILLE DENTAL
+PROJECT DOCUMENTATION
+
+1. Problem Definition
+Dental patients and oral-health professionals need clear access to dental information, available specialists, appointment options, education, research and related care products. The website centralizes these activities in an accessible responsive SPA.
+
+2. Objectives
+- Increase awareness of oral health and dental services.
+- Provide clear navigation for patients and professionals.
+- Help users compare doctor locations and schedules.
+- Support appointment requests.
+- Provide free education and research resources.
+- Present oral-care products, stock status and user ratings.
+
+3. Design Specifications
+The interface uses a calm medical palette of deep green, soft mint, cream and white. Typography combines a premium serif display face with a readable sans-serif interface. Desktop navigation is sticky, mobile navigation collapses, cards use soft borders and shadows, and route transitions use fade-in animation.
+
+4. Information Architecture
+Home
+Appointments
+Professional and Patient Education
+Research summaries, image gallery and in-page video gallery
+Products
+Gallery
+About Us
+Contact Us
+Queries
+Site Map
+Privacy
+
+5. Data Flow
+Browser Route Request -> Hash Route Detection -> SPA View Renderer -> JSON Data Retrieval -> Filtered View Rendering -> Browser Interaction -> Local Confirmation or Local Storage Update
+Availability Matcher: Selected Date and Time -> Day and Clinic-Hour Comparison -> Matching Doctor Cards -> Appointment Form
+Countdown: Local Appointment Request -> Browser Local Storage -> Countdown Display -> Clear Local Request
+
+6. Functional Testing Data
+Doctor name: Dr. Evelyn Hart
+Specialty: Restorative Dentistry
+Location: London, United Kingdom
+Schedule: Monday-Thursday, 8:00 AM-4:00 PM
+Directory: 28 illustrative profiles, including 4 clinicians based in Pakistan
+
+Product name: HydraClean Sonic Brush
+Category: Electric
+Stock: In stock
+Test rating: 5 stars
+
+Appointment test data:
+Name: Test Patient
+Phone: +1 618 555 0100
+Date: Future browser-selected date
+Time: 10:00 AM
+Reason: Routine dental examination
+
+7. Test Cases
+- Homepage loads and primary navigation is visible.
+- Every hash route renders its corresponding page.
+- Doctor cards display complete location and schedule information.
+- Doctor region filters update the displayed grid.
+- Doctor rating submissions update the displayed sample average and persist locally.
+- Availability matching compares selected weekday and time against clinician schedules.
+- Appointment form checks doctor hours, saves a local request and runs a countdown.
+- Appointment request can be cleared from local storage.
+- Product filters hide and show categories.
+- Product ratings update with a star selection and are stored locally.
+- Query FAQ entries expand and collapse.
+- Education and research topics open in an in-page dialog rather than a new tab.
+- Contact form validates and sends a browser confirmation.
+- Mobile menu opens and closes.
+- Visitor count persists between page refreshes.
+- Footer ticker updates live date and time.
+- Geolocation remains optional and permission-safe.
+- Image tags contain blank src attributes for the student to replace with licensed image URLs.
+- Research video gallery contains inline HTML5 video source slots to fill with licensed clips.
+
+8. Installation Instructions
+No package installation is required. Open a local HTTP server in the project directory. A local server is required so browser JavaScript can retrieve JSON files. The included ReadMe.txt provides the launch command.
+
+9. Limitations and Assumptions
+This is a front-end student project. Appointment requests and contact messages are demonstrations. Clinical content is informational and is not a substitute for professional medical advice. Organization, doctor profiles, schedules, ratings and product details are project demonstration data. Video source URLs and image URLs need to be supplied by the student; use assets that you own or are licensed to use.

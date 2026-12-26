@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Belleville Dental - modern dental care, education, research and oral health products.">
+  <title>Belleville Dental | Care Beyond Expectation</title>
+  <link rel="icon" type="image/png" href="assets/belleville-logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="pageLoader" class="page-loader" aria-hidden="true"><div class="loader-mark"><img src="assets/belleville-logo.png" alt=""></div></div>
+
+  <header class="topbar">
+    <a class="brand" href="#home" data-route="home" aria-label="Belleville Dental home">
+      <span class="brand-mark" aria-hidden="true">
+        <img src="assets/belleville-logo.png" alt="">
+      </span>
+      <span><strong>Belleville</strong><small>DENTAL</small></span>
+    </a>
+    <nav class="main-nav" id="mainNav" aria-label="Primary navigation">
+      <a href="#home" data-route="home" class="nav-link active">Home</a>
+      <a href="#appointments" data-route="appointments" class="nav-link">Appointments</a>
+      <a href="#education" data-route="education" class="nav-link">Professional &amp; Patient Education</a>
+      <a href="#research" data-route="research" class="nav-link">Research &amp; Media</a>
+      <a href="#products" data-route="products" class="nav-link">Products</a>
+      <a href="#gallery" data-route="gallery" class="nav-link">Gallery</a>
+      <a href="#about" data-route="about" class="nav-link">About Us</a>
+      <a href="#contact" data-route="contact" class="nav-link">Contact Us</a>
+      <div class="nav-sitemap">
+        <button type="button" class="nav-sitemap-toggle" id="navSitemapToggle" aria-expanded="false" aria-controls="headerSitemap">
+          Site Map <span aria-hidden="true">⌄</span>
+        </button>
+        <div class="nav-sitemap-panel" id="headerSitemap">
+          <div>
+            <h4>Care &amp; Services</h4>
+            <a href="#home" data-route="home">Home</a>
+            <a href="#appointments" data-route="appointments">Appointments</a>
+            <a href="#about" data-route="about">About Us</a>
+            <a href="#contact" data-route="contact">Contact Us</a>
+          </div>
+          <div>
+            <h4>Education &amp; Research</h4>
+            <a href="#education" data-route="education">Professional &amp; Patient Education</a>
+            <a href="#research" data-route="research">Research Summaries</a>
+            <a href="#research" data-route="research">Image Gallery</a>
+            <a href="#research" data-route="research">In-page Video Gallery</a>
+          </div>
+          <div>
+            <h4>More</h4>
+            <a href="#products" data-route="products">Products</a>
+            <a href="#gallery" data-route="gallery">Gallery</a>
+            <a href="#queries" data-route="queries">Queries</a>
+            <a href="#privacy" data-route="privacy">Privacy</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+    <div class="header-actions">
+      <div class="visitor-count" title="Visitor count" aria-live="polite"><span class="pulse-dot"></span><span class="visitor-label">Visitors</span><strong id="visitorCount">1,248</strong></div>
+      <a href="#appointments" class="header-cta" data-route="appointments">Book a Visit <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main id="app" aria-live="polite"></main>
+
+  <footer class="footer">
+    <div class="footer-grid">
+      <div>
+        <a class="brand footer-brand" href="#home" data-route="home"><span class="brand-mark"><img src="assets/belleville-logo.png" alt=""></span><span><strong>Belleville</strong><small>DENTAL</small></span></a>
+        <p>Thoughtful dentistry, advanced care and a healthier smile for every generation.</p>
+      </div>
+      <div><h4>Explore</h4><a href="#appointments" data-route="appointments">Appointments</a><a href="#education" data-route="education">Education</a><a href="#research" data-route="research">Research</a><a href="#products" data-route="products">Products</a></div>
+      <div><h4>Information</h4><a href="#about" data-route="about">About Us</a><a href="#gallery" data-route="gallery">Gallery</a><a href="#contact" data-route="contact">Contact</a><a href="#sitemap" data-route="sitemap">Site Map</a></div>
+      <div><h4>Contact</h4><p>2121 College Avenue<br>Belleville, Illinois 62220</p><p><a href="tel:+16182342333">+1 (618) 234-2333</a><br><a href="mailto:care@belleville-dental.com">care@belleville-dental.com</a></p></div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 Belleville Dental. All rights reserved.</span><div><a href="#queries" data-route="queries">Queries</a><a href="#privacy" data-route="privacy">Privacy</a></div></div>
+  </footer>
+
+  <div class="status-ticker" aria-label="Live date, time and location">
+    <div class="ticker-track">
+      <span><strong>LIVE</strong></span><span id="tickerDate"></span><span id="tickerTime"></span><span id="tickerLocation">Detecting location…</span><span>Emergency care: +1 (618) 234-2333</span>
+    </div>
+  </div>
+  <button type="button" class="back-to-top" id="backToTop" aria-label="Back to top">
+    <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </button>
+  <div id="toast" class="toast" role="status"></div>
+  <dialog id="contentDialog" class="content-dialog" aria-labelledby="dialogTitle">
+    <div class="dialog-shell">
+      <button id="dialogClose" class="dialog-close" type="button" aria-label="Close details">×</button>
+      <div id="dialogBody"></div>
+    </div>
+  </dialog>
+  <script src="script.js?v=9"></script>
+</body>
+</html>
